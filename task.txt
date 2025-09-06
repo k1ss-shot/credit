@@ -1,0 +1,12 @@
+Тестовое задание (1,5 - 2 недели)
+Сделать мини-сервис для заявок на кредит:
+1. API на FastAPI или Flask:
+o POST /applications — подача заявки (ФИО, сумма кредита, телефон).
+o GET /applications — список заявок.
+o GET /applications/{id} — заявка по id.
+o PUT /applications/{id}/status — смена статуса (new, approved, rejected).
+o Авторизация JWT
+2. Сохранять данные в PostgreSQL (или SQLite, если тяжело).
+3. Документация Swagger (встроена в FastAPI).
+4. Сделать простую проверку (например, если сумма > 100000, автоматически статус = rejected).
+5. Проект выложить на Github
